@@ -1,0 +1,2 @@
+timestamp,session_id,query,response,crisis_flag
+2025-08-06T16:57:23.366577,string,i am feeling overwhelmed from exams,"Error generating response: Invalid input type <class 'dict'>. Must be a PromptValue, str, or list of BaseMessages.",False
